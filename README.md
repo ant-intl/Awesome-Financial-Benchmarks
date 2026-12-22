@@ -2,7 +2,9 @@
 
 > Benchmarks for financial LLMs and agents: from fixed-input reasoning to interactive research, workflows, and decision-making.
 
-📄 Paper (Coming soon)
+📄 Paper (Coming soon), Website (Coming soon)
+
+We will launch the website and open-source its code once the review is complete.
 
 This repository is a task-oriented companion to **Toward Reliable Intelligence in High-Stakes Domains: A Survey of Financial Benchmarks**.
 
