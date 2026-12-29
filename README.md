@@ -172,7 +172,7 @@ These three dimension groups support benchmark selection.
 <a id="financial-business-workflow-execution"></a>
 
 <details>
-<summary><strong>Financial Business Workflow Execution</strong> (20 resources)</summary>
+<summary><strong>Financial Business Workflow Execution</strong> (21 resources)</summary>
 
 - **AUDITFLOW** (2026). [Executable Symbolic Environments for Structured Financial Reporting Verification](https://arxiv.org/abs/2606.03031).
 - [**Alipay-PIBench: A Realistic Payment Integration Benchmark for Coding Agents**](https://arxiv.org/abs/2607.14573v4) (2026).
@@ -180,6 +180,7 @@ These three dimension groups support benchmark selection.
 - **BankerToolBench** (2026). [Evaluating AI Agents in End-to-End Investment Banking Workflows](https://arxiv.org/abs/2604.11304v1).
 - **CFAgentBench** (2026). [A Reproducible Environment and Benchmark for Autonomous Construction-Finance Agents](https://arxiv.org/abs/2606.22000).
 - **DFAH-Bench** (2026). [Benchmarking Observable Agent Instability in Financial Decision-Making](https://arxiv.org/abs/2607.20491v3).
+- **FinAudit-Benchmark** (2026). [FinAudit-Benchmark v0.9.1](https://zenodo.org/records/25722442). [Code](https://github.com/robertmtolan/FinAudit-Benchmark) [Data](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)
 - **FinToolBench** (2026). [Evaluating LLM Agents for Real-World Financial Tool Use](https://arxiv.org/abs/2603.08262v2).
 - **FinTrace** (2026). [Holistic Trajectory-Level Evaluation of LLM Tool Calling for Long-Horizon Financial Tasks](https://arxiv.org/abs/2604.10015v3).
 - **FinVault** (2026). [Benchmarking Financial Agent Safety in Execution-Grounded Environments](https://arxiv.org/abs/2601.07853).
